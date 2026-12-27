@@ -32,7 +32,6 @@
       <a data-tab="home" href="#home">홈</a>
       <a data-tab="start" href="#start">방송 시작</a>
       <a data-tab="api" href="#api">후원 효과</a>
-      <a data-tab="help" href="#help">문제 해결</a>
     </div>
   </nav>
 </header>
@@ -75,7 +74,6 @@
       <div class="quick-grid">
         <article class="paper quick"><div class="icon">🌱</div><h3>기본 목표</h3><p>당근을 수확해 팔고, 도구와 드론을 업그레이드하며 새 밭을 엽니다.</p><a href="#api">시청자 효과 확인 →</a></article>
         <article class="paper quick"><div class="icon">📺</div><h3>시청자 참여</h3><p>후원은 즉시 효과가 되고, 일부 효과는 지정 채팅어로 시청자가 함께 참여합니다.</p><a href="#api">채팅 참여 효과 →</a></article>
-        <article class="paper quick"><div class="icon">🛠️</div><h3>문제가 생기면</h3><p>누락 후원은 F7로 처리하고, 설치 오류는 모드 로그에서 확인합니다.</p><a href="#help">문제 해결 →</a></article>
       </div>
     </section>
 
@@ -109,27 +107,14 @@
       <p class="rule-note">효과와 개수는 서버 보상표를 기준으로 안내합니다. 방송용 보상표가 변경되면 이 페이지도 함께 갱신하세요.</p>
     </section>
 
-    <section class="section tab-panel" id="help" hidden>
-      <div class="section-head"><span class="num">04</span><h2>문제 해결</h2><small>HELP</small></div>
-      <div class="faq">
-        <details open><summary>후원 효과가 적용되지 않았어요.</summary><p>먼저 게임 창을 앞에 둔 상태에서 플랫폼 연동을 다시 확인하세요. 누락된 후원이라면 <kbd>F7</kbd>을 눌러 직접 지급 메뉴를 열고 해당 후원 항목을 선택합니다. 방향키 또는 W/S로 고른 뒤 Enter를 두 번 누르면 지급됩니다.</p></details>
-        <details><summary>F7 직접 지급은 언제 쓰나요?</summary><p>후원은 확인됐지만 게임 효과가 누락됐을 때만 사용하세요. 직접 지급도 실제 후원과 같은 효과가 적용되며, 지급 기록은 운영자에게 3일 동안 보입니다.</p></details>
-        <details><summary>모드가 게임에서 보이지 않아요.</summary><ul><li>Steam 실행 대신 바탕화면의 <strong>Quadrillion Carrots (모드)</strong> 바로가기로 실행합니다.</li><li>게임 업데이트 직후라면 바로가기로 한 번 실행해 모드 파일을 다시 만듭니다.</li><li>게임 폴더의 <strong>QCModLoader\업데이트.bat</strong>을 실행해 강제로 다시 설치할 수 있습니다.</li></ul></details>
-        <details><summary>설치 또는 로딩 오류는 어디서 확인하나요?</summary><ul><li><strong>게임 폴더\QCModLoader\modloader.log</strong>: 설치·업데이트 기록</li><li><strong>게임 폴더\BepInEx\LogOutput.log</strong>: 모드 로딩 기록</li></ul></details>
-        <details><summary>모드를 완전히 제거하려면 어떻게 하나요?</summary><p>게임 폴더의 <strong>QCModLoader\제거.bat</strong>을 실행하세요. 원본 게임 파일은 건드리지 않습니다. 필요하면 Steam의 게임 파일 무결성 확인으로 원래 상태를 복구할 수 있습니다.</p></details>
-      </div>
-      <article class="paper contact"><h3>방송 시작 전 마지막 확인</h3><p>모드 바로가기로 게임을 실행한 뒤, 게임 창에서 F8 또는 F9로 플랫폼을 연동하세요. 이후 후원 효과가 들어오는지 F7 메뉴의 보상 목록으로도 확인할 수 있습니다.</p></article>
-    </section>
   </div>
 </main>
 <footer>
   <strong>🥕 돌당근 서버 위키</strong>
-  <p>Quadrillion Carrots 방송 연동 모드 안내입니다. OWN IT SOLUTIONS, SOOP, 네이버(치지직)의 공식 페이지가 아닙니다.</p>
-  <p><a href="../privacy/">개인정보처리방침</a></p>
 </footer>
 <script>
   (() => {
-    const ids = ["home", "start", "api", "help"];
+    const ids = ["home", "start", "api"];
     const wrap = document.querySelector(".wrap");
     function renderTab() {
       let id = location.hash.slice(1);
