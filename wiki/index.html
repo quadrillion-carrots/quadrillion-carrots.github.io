@@ -69,6 +69,8 @@
         <article class="paper key-card"><h3><kbd>F8</kbd> 치지직 연동</h3><p>게임 창에서 F8를 누른 뒤 치지직 로그인을 완료하세요.</p></article>
         <article class="paper key-card"><h3><kbd>F10</kbd> 연동 해제</h3><p>F10을 두 번 누르면 SOOP·치지직 연동을 모두 해제합니다.</p></article>
         <article class="paper key-card"><h3><kbd>F7</kbd> 누락 후원 직접 지급</h3><p>후원 효과가 누락됐을 때 직접 지급 메뉴를 엽니다. 실제 후원과 같은 효과가 적용됩니다.</p></article>
+        <article class="paper key-card"><h3><kbd>G</kbd> 잠자리채</h3><p>잠자리채를 꺼내고 넣습니다. 꺼낸 뒤 마우스 왼쪽으로 휘둘러 도둑토끼를 잡습니다. 숫자 키로 게임 도구를 고르면 자동으로 넣습니다.</p></article>
+        <article class="paper key-card"><h3><kbd>E</kbd> 황금당근 판매</h3><p>당근비행선이 떨어뜨린 황금당근을 들고 판매소 앞에서 누르면 팝니다.</p></article>
       </div>
       <aside class="callout good"><strong>방송 전 확인</strong><p>게임 창을 앞에 둔 상태에서 단축키를 누르세요. 연동을 마치면 다음부터는 게임 실행 시 자동으로 연결됩니다.</p></aside>
       <div class="quick-grid">
@@ -85,26 +87,28 @@
         <div class="legend"><span class="kind help">도움</span><span class="kind attack">방해</span><span class="kind info">시청자 참여</span></div>
       </article>
       <div class="api">
-        <article class="paper api-card attack"><div class="api-icon">🤧</div><div><div class="api-head"><span class="amount">10개</span><h3>당근알러지</h3><span class="kind attack">방해</span></div><p><strong>60초 동안</strong> 주기적으로 재채기합니다. 재채기하면 가방의 당근 2~5개가 튀어나갑니다.</p></div></article>
-        <article class="paper api-card help"><div class="api-icon">🧑‍🌾</div><div><div class="api-head"><span class="amount">15개</span><h3>시청농</h3><span class="kind help">도움</span></div><p>시청자 농부가 플레이어 주변에서 당근을 캡니다. 같은 시청자의 후원은 시간이 누적됩니다.</p></div></article>
-        <article class="paper api-card info"><div class="api-icon">🪨</div><div><div class="api-head"><span class="amount">16개</span><h3>돌당근</h3><span class="kind info">채팅</span></div><p><strong>60초간</strong> 채팅에 <strong>당근</strong>을 입력하면 돌당근이 생깁니다. 한 번에 최대 1,000개이며 일반 당근보다 5배 단단합니다.</p></div></article>
-        <article class="paper api-card attack"><div class="api-icon">❄️</div><div><div class="api-head"><span class="amount">17개</span><h3>얼음</h3><span class="kind attack">방해</span></div><p><strong>30초 동안</strong> 얼어붙습니다. 이동, 시야 조작, 당근 수확을 할 수 없습니다.</p></div></article>
-        <article class="paper api-card help"><div class="api-icon">✨</div><div><div class="api-head"><span class="amount">18개</span><h3>황금당근</h3><span class="kind info">채팅</span></div><p><strong>60초간</strong> 채팅에 <strong>영차</strong>를 입력하면 황금당근이 생깁니다. 최대 300개이며, 캐기 전까지 이자가 붙습니다.</p></div></article>
-        <article class="paper api-card attack"><div class="api-icon">🚧</div><div><div class="api-head"><span class="amount">19개</span><h3>구멍막기</h3><span class="kind attack">방해</span></div><p><strong>180초 동안</strong> 당근을 판매할 수 없습니다.</p></div></article>
-        <article class="paper api-card attack"><div class="api-icon">🌿</div><div><div class="api-head"><span class="amount">20개</span><h3>만드라고라</h3><span class="kind attack">방해</span></div><p>만드라고라가 들고 있는 당근의 1~5%를 훔쳐 달아납니다. 잠자리채로 잡을 수 있습니다.</p></div></article>
-        <article class="paper api-card attack"><div class="api-icon">🌿×10</div><div><div class="api-head"><span class="amount">200개</span><h3>만드라고라 10마리</h3><span class="kind attack">방해</span></div><p>만드라고라 10마리가 한꺼번에 나타납니다.</p></div></article>
-        <article class="paper api-card attack"><div class="api-icon">🎰</div><div><div class="api-head"><span class="amount">300개</span><h3>도구버려</h3><span class="kind attack">방해</span></div><p>룰렛으로 맨손을 제외한 보유 도구 하나가 파괴됩니다. 파괴된 도구는 상점에서 다시 살 수 있습니다.</p></div></article>
-        <article class="paper api-card help"><div class="api-icon">🎈</div><div><div class="api-head"><span class="amount">310개</span><h3>당근비행선</h3><span class="kind help">도움</span></div><p><strong>30초 동안</strong> 비행선이 지나가며 플레이어 주변에 돈을 뿌립니다.</p></div></article>
+        <article class="paper api-card attack"><div class="api-icon">🤧</div><div><div class="api-head"><span class="amount">33개</span><h3>당근알러지</h3><span class="kind attack">방해</span></div><p><strong>10~15초 동안</strong>(무작위) 1초마다 50% 확률로 재채기합니다. 재채기할 때마다 가방의 당근 2~5개가 6~15m 밖으로 튀어나갑니다. 튀어나간 당근은 다가가면 다시 주울 수 있습니다.</p></div></article>
+        <article class="paper api-card attack"><div class="api-icon">🐰</div><div><div class="api-head"><span class="amount">50개</span><h3>도둑토끼</h3><span class="kind attack">방해</span></div><p>도둑토끼가 가방의 당근 <strong>1~5%</strong>(최소 1개)를 훔쳐 달아납니다. 달아나는 동안 <strong>5초마다</strong> 주변 40m 안의 바닥에 떨어진 당근도 하나씩 가져갑니다. 속도는 플레이어와 같습니다. 달리기(Shift)를 해금했으면 달리기 속도, 아니면 걷는 속도입니다. <kbd>G</kbd>로 잠자리채를 꺼내 마우스 왼쪽으로 잡으면 훔친 당근을 모두 돌려받습니다. 도둑토끼는 잡을 때까지 사라지지 않고, 후원이 올 때마다 한 마리씩 더 나타납니다.</p></div></article>
+        <article class="paper api-card attack"><div class="api-icon">🪨</div><div><div class="api-head"><span class="amount">100개</span><h3>돌당근</h3><span class="kind info">채팅 참여</span></div><p><strong>30초 동안</strong> 채팅에 <strong>당근</strong>을 입력할 때마다 플레이어 주변 당근 하나가 돌당근으로 바뀝니다. 한 번에 최대 1,000개이며, 일반 당근보다 <strong>10배</strong> 단단합니다.</p></div></article>
+        <article class="paper api-card help"><div class="api-icon">✨</div><div><div class="api-head"><span class="amount">110개</span><h3>황금당근</h3><span class="kind info">채팅 참여</span></div><p><strong>30초 동안</strong> 채팅에 <strong>영차</strong>를 입력하면 그 시청자 닉네임이 붙은 황금당근이 플레이어 주변에 생깁니다. 최대 1,000개이며 돌당근도 황금당근이 될 수 있습니다. 캐서 팔면 그 당근 1개 판매값의 <strong>1~5%</strong>를 더 받습니다(예: 당근 1개 0.25원, 이자 3% → +0.0075원). 10분 안에 캐지 않으면 사라집니다. 플레이어 주변 25m 안의 당근만 황금당근이 되므로, 밭 가까이에 있어야 많이 생깁니다.</p></div></article>
+        <article class="paper api-card attack"><div class="api-icon">❄</div><div><div class="api-head"><span class="amount">200개</span><h3>빙결</h3><span class="kind attack">방해</span></div><p><strong>30초 동안</strong> 몸이 얼어 느려지고 화면 가장자리에 서리가 낍니다. 이동 속도는 40%, 당근 캐는 속도는 35%가 됩니다.</p></div></article>
+        <article class="paper api-card attack"><div class="api-icon">🚧</div><div><div class="api-head"><span class="amount">222개</span><h3>구멍막기</h3><span class="kind attack">방해</span></div><p><strong>60초 동안</strong> 판매소에서 당근을 팔 수 없습니다. 당근비행선의 황금당근도 팔 수 없습니다.</p></div></article>
+        <article class="paper api-card attack"><div class="api-icon">🎰</div><div><div class="api-head"><span class="amount">333개</span><h3>랜덤도구파괴</h3><span class="kind attack">방해</span></div><p>화면 가운데에서 도구 룰렛이 4초 동안 돌고, 멈춘 도구 하나가 파괴됩니다. 맨손은 파괴되지 않으며, 파괴된 도구는 상점에서 다시 살 수 있습니다. 룰렛이 도는 중에 또 후원이 오면 끝난 뒤 차례로 돕니다.</p></div></article>
+        <article class="paper api-card attack"><div class="api-icon">🐰</div><div><div class="api-head"><span class="amount">500개</span><h3>도둑토끼</h3><span class="kind attack">방해</span></div><p>50개와 같은 도둑토끼가 나타나 가방의 당근 <strong>1~5%</strong>(최소 1개)를 훔쳐 달아납니다. <kbd>G</kbd>로 잠자리채를 꺼내 마우스 왼쪽으로 잡으면 훔친 당근을 모두 돌려받습니다. 도둑토끼는 잡을 때까지 사라지지 않고, 후원이 올 때마다 한 마리씩 더 나타납니다.</p></div></article>
+        <article class="paper api-card help"><div class="api-icon">🧑‍🌾</div><div><div class="api-head"><span class="amount">510개</span><h3>슈퍼농부</h3><span class="kind help">도움</span></div><p><strong>60초 동안</strong> 후원자 닉네임의 농부가 플레이어 주변 8m에서 당근을 캡니다. <strong>유탄발사기</strong>로 쏘고 <strong>진공청소기</strong>로 빨아들이기를 반복하며, 플레이어가 두 도구를 해금하지 않았어도 씁니다. 빨아들인 당근은 플레이어 가방에 바로 들어갑니다. 같은 시청자가 다시 후원하면 남은 시간이 더해집니다(최대 30분).</p></div></article>
+        <article class="paper api-card help"><div class="api-icon">🎈</div><div><div class="api-head"><span class="amount">700개</span><h3>당근비행선</h3><span class="kind help">도움</span></div><p>후원자 닉네임을 단 비행선이 30초 동안 지나가며, 후원이 들어온 자리 근처에 <strong>황금당근 10개</strong>를 떨어뜨립니다. 당근이 땅에 닿은 뒤 <strong>15초 안에</strong> 다가가서 줍고, 판매소 앞에서 <kbd>E</kbd>를 누르면 하나당 1,000원에 팔립니다(모두 팔면 10,000원). 15초가 지나면 바닥과 손에 든 것 모두 사라집니다.</p></div></article>
+        <article class="paper api-card help"><div class="api-icon">🌱</div><div><div class="api-head"><span class="amount">4,444개</span><h3>당근리셋</h3><span class="kind help">도움</span></div><p>모든 밭의 캔 당근이 처음 자리에 다시 자랍니다. 남아 있는 당근은 체력이 가득 차고, 돌당근과 황금당근은 보통 당근으로 돌아갑니다. 가방의 당근, 돈, 해금한 지역은 그대로이고, 밭의 진행도 숫자는 다시 자란 만큼 줄어듭니다. 이미 바닥에 떨어진 당근은 다시 심지 않습니다. 리셋이 진행 중일 때 또 오면 끝난 뒤 차례로 실행됩니다.</p></div></article>
       </div>
       <article class="paper details">
         <h3>스트리머가 알아두면 좋은 점</h3>
         <ul>
-          <li>시간이 있는 효과는 같은 효과가 다시 오면 남은 시간이 더해집니다.</li>
+          <li>빙결·당근알러지·구멍막기·돌당근은 같은 효과가 다시 오면 남은 시간이 더해집니다. 슈퍼농부는 같은 시청자가 다시 후원할 때만 시간이 더해집니다(최대 30분).</li>
+          <li>랜덤도구파괴·당근비행선·황금당근·당근리셋은 앞의 같은 효과가 진행되는 동안 기다렸다가 차례로 실행됩니다(비행선은 배가 지나가는 동안, 황금당근은 채팅 모집이 끝날 때까지). 도둑토끼는 기다리지 않고 후원마다 바로 나타납니다.</li>
           <li>돌당근과 황금당근은 시청자 채팅 참여가 필요합니다. 화면 왼쪽 위에서 남은 시간과 채팅 수를 확인할 수 있습니다.</li>
-          <li>어느 규칙에도 맞지 않는 후원은 거대 당근 성장에 누적될 수 있습니다. 거대 당근이 다 자라면 뽑아 보상을 받습니다.</li>
+          <li>효과는 표의 개수와 정확히 같을 때만 나옵니다. 표에 없는 개수의 후원은 효과 없이 후원 알림만 뜹니다.</li>
         </ul>
       </article>
-      <p class="rule-note">효과와 개수는 서버 보상표를 기준으로 안내합니다. 방송용 보상표가 변경되면 이 페이지도 함께 갱신하세요.</p>
+      <p class="rule-note">효과와 개수는 서버 보상표 기준입니다(2026년 12월 29일 갱신). 스트리머마다 관리자가 개수를 다르게 정했을 수 있습니다.</p>
     </section>
 
   </div>
